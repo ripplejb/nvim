@@ -11,14 +11,27 @@ Please ensure you have the following prerequisites installed:
 - ripgrep
 - fd
 - fzf
+- make
+- A C compiler (`gcc` or `clang`, required by Treesitter)
+- A [Nerd Font](https://www.nerdfonts.com/) in your terminal
+- unzip
+- 7zip
+- nodejs & npm (required for JS/TS, MCP Hub, and several Mason LSPs)
+- rust & rust-analyzer (required to build `avante.nvim` and for Rust support)
 - dotnet [If you don't want dotnet support, remove the plugin]
-- nodejs [If you don't want node support, remove the plugin]
 - python [If you don't want python support, remove the plugin]
 - golang [If you don't want golang support, remove the plugin]
 - zig [If you don't want zig support, remove the plugin]
 - lean [If you don't want lean support, remove the plugin]
-- unzip
-- 7zip
+- agy (Antigravity CLI) [If you don't want Antigravity support, change the avante plugin]
+- ollama [If you don't want local Ollama support, remove the plugin]
+
+## AI Assistant
+
+This configuration supports **Antigravity** (`agy`) by default.
+To use another AI provider, update the `avante` plugin configuration in `lua/plugins/avante.lua`.
+
+## Clipboard
 
 **To set up clipboard, please set up appropriate clipboard tool for your OS:**
 
