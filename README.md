@@ -15,6 +15,7 @@ Please ensure you have the following prerequisites installed:
 - nodejs [If you don't want node support, remove the plugin]
 - python [If you don't want python support, remove the plugin]
 - golang [If you don't want golang support, remove the plugin]
+- zig [If you don't want zig support, remove the plugin]
 - unzip
 - 7zip
 
