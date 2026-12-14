@@ -16,6 +16,7 @@ Please ensure you have the following prerequisites installed:
 - python [If you don't want python support, remove the plugin]
 - golang [If you don't want golang support, remove the plugin]
 - zig [If you don't want zig support, remove the plugin]
+- lean [If you don't want lean support, remove the plugin]
 - unzip
 - 7zip
 
